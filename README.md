@@ -75,6 +75,26 @@ WSGG-H2O-CO2-NH3/
 
 ---
 
+## Cite as
+
+If you use this work in your research, please cite as follows,
+
+```bibtex
+@article{Wang2026PINNWSGGNH3,
+  title = {Physics-informed neural network {WSGG} model for radiative heat transfer in {H$_2$O}--{CO$_2$}--{NH$_3$} gas mixtures relevant to ammonia combustion},
+  author = {Wang, Jiaxin and Chen, Wei and Ren, Tao},
+  year = {2026},
+  journal = {Proceedings of the Combustion Institute},
+  volume = {42},
+  pages = {106476},
+  issn = {1540-7489},
+  doi = {10.1016/j.proci.2026.106476}
+}
+```
+
+J. Wang, W. Chen, and T. Ren, “Physics-informed neural network WSGG model for radiative heat transfer in H₂O–CO₂–NH₃ gas mixtures relevant to ammonia combustion,” *Proceedings of the Combustion Institute*, vol. 42, Article 106476, 2026, doi: [10.1016/j.proci.2026.106476](https://doi.org/10.1016/j.proci.2026.106476).
+
+---
 ## License
 
 This project is released under the **MIT License** — see the [`LICENSE`](LICENSE) file for details.
